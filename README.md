@@ -1,43 +1,43 @@
-#include <stdio.h>
+Toll Booth Vehicle Count System
 
-void displayReport(int vehicleCount[], int n) {
-    int total = 0;
-    printf("\n--- Toll Booth Vehicle Report ---\n");
-    for (int i = 0; i < n; i++) {
-        printf("Vehicle Type %d: %d\n", i + 1, vehicleCount[i]);
-        total += vehicleCount[i];
-    }
-    printf("Total Vehicles: %d\n", total);
-}
+📌 Project Overview
 
-int main() {
-    int n = 4; 
-    int vehicleCount[4] = {0}; 
-    int choice, entries;
+The Toll Booth Vehicle Count System is a C-based application designed to automate the logging of traffic flow at toll plazas. By using a 1D array-based approach, the system maps specific vehicle categories to array indices, allowing for efficient real-time data entry and reporting.
 
-    printf("Welcome to Toll Booth Vehicle Count System\n");
-    printf("Vehicle Types:\n");
-    printf("1. Car\n2. Bike\n3. Truck\n4. Bus\n");
+🎯 Purpose
 
-    printf("\nEnter number of entries: ");
-    scanf("%d", &entries);
+The primary goal of this project is to replace manual paper logging with a digital interface. It serves as a foundational model for:
 
+    Data Organization: Demonstrating how arrays can simplify the management of multiple related variables.
+
+    Accuracy: Reducing human error in tallies by using a structured increment logic.
+
+    Categorization: Providing a clear method to distinguish between different vehicle classes (Cars, Trucks, Bikes, Buses) for infrastructure planning.
     
-    for (int i = 0; i < entries; i++) {
-        printf("Enter vehicle type (1-Car, 2-Bike, 3-Truck, 4-Bus): ");
-        scanf("%d", &choice);
 
-        if (choice >= 1 && choice <= n) {
-            vehicleCount[choice - 1]++; 
-        } else {
-            printf("Invalid vehicle type! Try again.\n");
-            i--; 
-        }
-    }
+🛠️ Utility (How it Works)
 
-    
-    displayReport(vehicleCount, n);
+The system utilizes core programming concepts to ensure reliability:
 
-    printf("\nThank you! Program ended.\n");
-    return 0;
-}
+    Index Mapping: Each vehicle type is assigned a unique ID (0–3), which corresponds directly to the array index.
+
+    Memory Efficiency: By using a single array instead of multiple variables, the program maintains a small memory footprint.
+
+    Scalability: The logic can be easily expanded to include dozens of vehicle types just by increasing the array size.
+
+    Validation: Includes logic to handle "Invalid Entries," ensuring that accidental keystrokes don't corrupt the data.
+
+🚀 Future Scope
+
+This project is designed to be the "kernel" of a much larger system. Future iterations could include:
+
+    Revenue Integration: Mapping a price_array to the count_array to calculate total earnings in real-time.
+
+    File Handling: Saving the daily counts to a .txt or .csv file so that data persists after the program closes.
+
+    Hardware Integration: Connecting the code to IR sensors or an Arduino/Raspberry Pi to count vehicles automatically as they pass.
+
+    Graphical UI: Transitioning from a command-line interface to a visual dashboard using libraries like GTK or Qt.
+
+   Output:
+   
