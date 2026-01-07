@@ -40,4 +40,8 @@ This project is designed to be the "kernel" of a much larger system. Future iter
     Graphical UI: Transitioning from a command-line interface to a visual dashboard using libraries like GTK or Qt.
 
    Output:
+
+
+   <img width="1915" height="1010" alt="image" src="https://github.com/user-attachments/assets/3a4be1a3-aaa8-4238-8965-54d47b879fac" />
+
    
